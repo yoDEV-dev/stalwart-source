@@ -17,6 +17,7 @@ their favicon. `YODEV.md` in each archive describes the change.
 
 | Release | Upstream base | Running on mail.yodev.dev since |
 |---|---|---|
+| `v1.0.3-yodev-52a7ff1` | v1.0.3 | 2026-12-16 |
 | `v1.0.1-yodev-229410d` | v1.0.1 | 2026-11-25 |
 
 ## License
